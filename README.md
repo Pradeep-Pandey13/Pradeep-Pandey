@@ -1,40 +1,92 @@
 <div align="center">
-  <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="650" height="300"/>
+
+# Hey, I'm Pradeep Pandey 👋
+
+### AI Content Creator • Newsletter Publisher • Former Web Developer
+
+Exploring AI, testing new tools, and sharing what actually works.
+
+[![Twitter](https://img.shields.io/badge/Follow%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Rixhabh__)
+[![Email](https://img.shields.io/badge/Contact%20Me-7843E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pandeybiz13@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/its_prdp)
+
 </div>
 
-<h1 align="center">Hi 👋, I'm Pradeep Pandey</h1>
-<h3 align="center">A Passionate Frontend Developer From India</h3>
+---
 
-- 🌱 I’m currently learning React and building projects using HTML, CSS, and JavaScript. 
+## A little about me
 
-- 📙 In my free time, I like reading Books.
+Three years ago, I was building websites and sharing coding resources.
+Today, I spend most of my time exploring artificial intelligence,
+experimenting with new technologies, and helping people get more
+out of AI.
 
-- 🤝 I’m looking forward to collaborate on projects.
+I'm particularly interested in what people can build with AI,
+regardless of their technical background.
 
-- 💬 Ask me about **JavaScript.**
+## 🚀 What I Do
 
-- 📫 How to reach me **measprdp@gmail.com**
+- 📰 Write **AI Insights**, a daily AI newsletter.
+- 🔍 Discover and test emerging AI tools and models.
+- 🎬 Experiment with AI image and video generation.
+- 🤖 Explore AI agents, automation, and vibe coding.
+- 📚 Share useful open-source projects and learning resources.
+- 🤝 Collaborate with AI startups and technology companies.
 
-- ⚡ Fun fact **I think I am Funny XD**
+## 🧠 Currently Exploring
 
-<h3 align="left">Connect with me:</h3>
+![Generative AI](https://img.shields.io/badge/Generative_AI-7843E9?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-7843E9?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-7843E9?style=flat-square)
+![Automation](https://img.shields.io/badge/Automation-7843E9?style=flat-square)
+![Open Source](https://img.shields.io/badge/Open_Source-7843E9?style=flat-square)
+![Vibe Coding](https://img.shields.io/badge/Vibe_Coding-7843E9?style=flat-square)
+![Creative AI](https://img.shields.io/badge/Creative_AI-7843E9?style=flat-square)
+
+## 🛠️ My Technical Background
+
+Before transitioning into AI content creation, I worked with web
+technologies and created resources for aspiring developers.
+
 <p align="left">
-<a href="https://twitter.com/div_pradeep" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="div_pradeep" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/pradeep pandey" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pradeep pandey" height="30" width="40" /></a>
-<a href="https://instagram.com/its_prdp" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="its_prdp" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/pradeep pandey" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="pradeep pandey" height="30" width="40" /></a>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,bootstrap,sass,git,github,figma,vscode&perline=13" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> </p>
+## 📌 Featured Repository
 
-### :fire: My Stats :
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=Pradeep-Pandey13&theme=dark&background=000000)](https://git.io/streak-stats)
+### [HTML, CSS & JavaScript Cheatsheets](https://github.com/Pradeep-Pandey13/CheatSheets-HTML-CSS-JavaScript)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Pradeep-Pandey13&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+A collection of web development cheatsheets I created and shared
+during my early days as a developer.
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/PandeyPradeep"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Pradeep Pandey" /></a></p><br><br><br>
+![Stars](https://img.shields.io/github/stars/Pradeep-Pandey13/CheatSheets-HTML-CSS-JavaScript?style=flat-square&color=7843E9)
+![Forks](https://img.shields.io/github/forks/Pradeep-Pandey13/CheatSheets-HTML-CSS-JavaScript?style=flat-square&color=7843E9)
 
+## 📰 AI Insights
+
+Every weekday, I break down the latest AI news, model releases,
+useful tools, and research into a three-minute read.
+
+My goal is simple. Help people stay updated with AI without
+spending hours scrolling through the internet.
+
+## 🤝 Let's Work Together
+
+I'm open to opportunities involving:
+
+- AI product launches and partnerships
+- Sponsored content and brand collaborations
+- Newsletter sponsorships
+- AI tools and open-source projects
+
+**Business inquiries:** [pandeybiz13@gmail.com](mailto:pandeybiz13@gmail.com)
+
+---
+
+<div align="center">
+
+### Thanks for stopping by!
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/PandeyPradeep)
+
+</div>
